@@ -1,0 +1,5 @@
+{
+  "name": "AI Banner Ad Generator",
+  "description": "Generate high-quality banner ads in standard sizes from a product description and URL using AI. This app leverages Gemini to create ad copy and Imagen to generate visuals.",
+  "requestFramePermissions": []
+}
